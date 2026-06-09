@@ -1,0 +1,40 @@
+<!--
+github username: elliott-tinkler
+elliott_tinkler@student.uml.edu
+-->
+
+<!doctype html>
+<html>
+    <head>
+        <title>Dynamic Multiplication Table</title>
+        <link rel="stylesheet" href="css/styles.css" />
+    </head>
+    <body>
+        <h1>Dynamic Multiplication Table</h1>
+        <!-- This form allows the user to put 4 values. The column values make up the horizontal range, while the
+        row values make up the vertical range.-->
+        <form id="form">
+            <label for="minCol">Minimum Column Value (Between -50 and 50)</label
+            ><br />
+            <input type="text" id="minCol" name="minCol" value="-50" /><br />
+            <span class="error" id="errorMinCol"></span>
+            <label for="maxCol">Maximum Column Value (Between -50 and 50)</label
+            ><br />
+            <input type="text" id="maxCol" name="maxCol" value="50" /><br />
+            <span class="error" id="errorMaxCol"></span>
+            <label for="minrow">Minimum Row Value (Between -50 and 50)</label
+            ><br />
+            <input type="text" id="minRow" name="minRow" value="-50" /><br />
+            <span class="error" id="errorMinRow"></span>
+            <label for="maxRow">Maximum Row Value (Between -50 and 50)</label
+            ><br />
+            <input type="text" id="maxRow" name="maxRow" value="50" /><br />
+            <span class="error" id="errorMaxRow"></span>
+            <input type="submit" value="Submit!" />
+        </form>
+        <!-- Table will be generated in container by the .js file -->
+        <div id="container"></div>
+
+        <script src="js/table.js"></script>
+    </body>
+</html>

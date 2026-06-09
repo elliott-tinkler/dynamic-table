@@ -1,0 +1,83 @@
+/*
+github username: elliott-tinkler
+elliott_tinkler@student.uml.edu
+*/
+
+/* Background of webpage will be green */
+body {
+    background-color: green;
+}
+
+/* Header style */
+h1 {
+    color: white;
+    font-size: 30px;
+}
+
+/* Puts form on left and table on right*/
+form {
+    float: left;
+    color: white;
+    padding-right: 30px;
+}
+
+/* Stylized form */
+form input[type="text"] {
+    text-align: center;
+    font-size: 24px;
+    padding: 5px 20px;
+}
+
+/* Bigger button */
+form input[type="submit"] {
+    text-align: center;
+    font-size: 24px;
+    height: 50px;
+    padding: 12px 50px;
+}
+
+/* Errors are red */
+.error {
+    font-size: 12px;
+    font-weight: bold;
+    color: red;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Settings for table inside scrollable container */
+#container {
+    color: white;
+    min-width: 400px;
+    max-width: 800px;
+    min-height: 400px;
+    max-height: 800px;
+    overflow: auto;
+}
+
+/* Elements which produce the table of products are highlighted in black */
+th {
+    background-color: black;
+}
+
+/* Table of products gets a checkerboard pattern */
+tr:nth-child(odd) td:nth-child(odd),
+tr:nth-child(even) td:nth-child(even) {
+    background-color: white;
+    color: #228822;
+}
+
+/* Table of products gets a checkerboard pattern (continued) */
+tr:nth-child(odd) td:nth-child(even),
+tr:nth-child(even) td:nth-child(odd) {
+    background-color: #228822;
+    color: white;
+}
+
+/* Spaced out cells */
+th,
+td,
+th {
+    padding: 5px;
+    border: 2px solid black;
+}
